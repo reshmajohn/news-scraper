@@ -3,7 +3,7 @@
 Scrapes the Hacker News front page and saves articles to a JSON file with a terminal summary printed on each run.
 
 **Target:** https://news.ycombinator.com/  
-HN was chosen because it's purely static HTML — no JS rendering, no aggressive bot detection, and the selectors have been stable for years.
+HN was chosen because it's purely static HTML - no JS rendering, no aggressive bot detection, and the selectors have been stable for years.
 
 ---
 
@@ -85,7 +85,7 @@ Sample output:
 }
 ```
 
-`summary` is always `null` — HN's listing page doesn't include article summaries. Getting them would require a separate request to each article URL.
+`summary` is always `null` - HN's listing page doesn't include article summaries. Getting them would require a separate request to each article URL.
 
 ---
 
@@ -103,7 +103,7 @@ SELECTORS = {
 }
 ```
 
-To find the new selectors: open HN in your browser, right-click a headline → **Inspect**, and locate the updated class or element name. Nothing else in the code needs to change.
+To find the new selectors: open HN in your browser, right-click a headline -> **Inspect**, and locate the updated class or element name. Nothing else in the code needs to change.
 
 ---
 
@@ -113,7 +113,7 @@ To find the new selectors: open HN in your browser, right-click a headline → *
 2. Update `SELECTORS` to match the new site's HTML
 3. Adjust `parse_articles()` if the page structure is significantly different
 
-If the target site relies on JavaScript to render content, an RSS feed is worth considering instead — most news sites publish one and it's far simpler to parse.
+If the target site relies on JavaScript to render content, an RSS feed is worth considering instead - most news sites publish one and it's far simpler to parse.
 
 ---
 
